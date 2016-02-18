@@ -9,6 +9,8 @@ This armor set allows the wearer to breathe underwater and enhances vision in an
 #Xenomorph Armor
 This armor set allows the wearer to climb vertical surfaces, but only if they have empty hands to hold on without falling.  Fall damage is also negated due to the strength and flexibility of the Xenomorph exoskeleton.  Xenomorph armor is dropped rarely from all Xenomorphs.  
 
+![](https://glixyl.files.wordpress.com/2016/02/xeno-climb-bonus.png)
+
 #Marine Armor  
 This armor set is a higher tier technology that requires the assembler to create the helmet, which is this sets true power as it allows you to scan the area for threats.  When worn as a set, the armor also imbues the wearer with resistance and strength.  
 
