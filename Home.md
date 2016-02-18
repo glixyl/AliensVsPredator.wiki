@@ -6,8 +6,8 @@ Author:
 Ri5ux  
 
 Contributors:  
-Texturing- CyberCat5555  
-Code- Hsyyid, glixyl  
+Texturing- CyberCat5555, Ri5ux  
+Code- Ri5ux, Hsyyid, glixyl  
 Sound Enhancements- ender23  
 
 
