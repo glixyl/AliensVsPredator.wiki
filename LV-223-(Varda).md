@@ -2,7 +2,7 @@ LV-223 (Varda) is one of three known moons of the gas giant Calpamos, located in
 
 Creatures that spawn naturally on Varda:
 * Hammerpede
-* Protomorph
+* Protomorph (Deacon)
 * Trilobite
 * Yautja
 * Yautja Berserker
