@@ -7,7 +7,7 @@ AliensVsPredator mod is created by Ri5ux and is designed to span the entire AVP 
 contributed to by:  
 Artwork: CyberCat5555  
 Code: Hsyyid, glixyl  
-Sound: ender23  
+Sound Effects: ender23  
 
 ##Aliens (Xenomorphs)  
 Ovamorph  
