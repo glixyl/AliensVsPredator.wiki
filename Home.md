@@ -9,12 +9,6 @@ Artwork: CyberCat5555
 Code: Hsyyid, glixyl  
 Sound: ender23  
 
-##Ores
-Copper  
-Bauxite (Aluminum)  
-Silicon  
-Lithium  
-
 ##Aliens (Xenomorphs)  
 Ovamorph  
 Hammerpede  
