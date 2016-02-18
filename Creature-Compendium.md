@@ -17,7 +17,7 @@ Sniper
 Pulse Rifle  
 
 ##Predator
-Yautja
+Yautja  
 Berserker (Mr. Black)  
 
 ##Hybrid
