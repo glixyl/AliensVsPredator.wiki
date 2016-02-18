@@ -20,6 +20,10 @@ Pulse Rifle
 Yautja  
 Berserker (Mr. Black)  
 
+##Engineer
+Engineer  
+Space Jockey  
+
 ##Hybrid
 Predalien  
 Synthetic  
