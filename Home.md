@@ -1,4 +1,4 @@
-![](http://aliensvspredator.org/image/aliensvspredator.png)
+![](http://aliensvspredator.org/image/prometheus-integration.png)
 
 ##AVP UNIVERSE WIKI
 
