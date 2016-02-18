@@ -1,16 +1,18 @@
-##AliensVsPredator Wikipedia
+#AliensVsPredator Wikipedia
 
-#Introduction
+##Introduction
 
-AliensVsPredator mod was created by Ri5ux and is contributed to by:  
+AliensVsPredator mod is created by Ri5ux and is designed to span the entire AVP Universe including Earth, LV-223 (Varda), LV-426 (Acheron) and more yet to be announced worlds.  
+
+contributed to by:  
 Artwork: CyberCat5555  
 Code: Hsyyid, glixyl  
 Sound: ender23  
 
-#Theme  
+##Theme  
 
-AliensVsPredator mod is designed to span the entire AVP Universe including Earth, LV-223 (Varda), LV-426 (Acheron) and more yet to be announced worlds.  
 
-#Strategy Guide  
+
+##Strategy Guide  
 
 ...
