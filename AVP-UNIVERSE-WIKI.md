@@ -6,8 +6,8 @@ Author:
 Ri5ux  
 
 Contributors:  
-Artwork: CyberCat5555  
-Code: Hsyyid, glixyl  
-Sound Enhancements: ender23  
+Artwork- CyberCat5555  
+Code- Hsyyid, glixyl  
+Sound Enhancements- ender23  
 
 
