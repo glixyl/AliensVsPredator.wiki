@@ -9,10 +9,9 @@ Artwork: CyberCat5555
 Code: Hsyyid, glixyl  
 Sound: ender23  
 
-##Theme  
+##Ores
 
-
-
-##Strategy Guide  
-
-...
+Copper  
+Bauxite (Aluminum)  
+Silicon  
+Lithium  
