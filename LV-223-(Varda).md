@@ -1,4 +1,4 @@
-LV-223 (Varda) is one of three known moons of the gas giant Calpamos, located in the Zeta2 Reticuli system. The moon has a large system of mountains, deserts and valleys.  
+LV-223 (Varda) is one of three known moons of the gas giant Calpamos, located in the Zeta2 Reticuli system. The moon has a large system of mountains, valleys and has a vast underground aquifer that can be located below Y=64.  
 
 Creatures that spawn naturally on Varda:
 * Hammerpede
