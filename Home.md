@@ -7,7 +7,7 @@ Ri5ux
 
 Contributors:  
 Texturing- CyberCat5555, Ri5ux  
-Code- Ri5ux, Hsyyid, glixyl  
+Code- Ri5ux, HassanS6000, glixyl  
 Sound Enhancements- ender23  
 
 
