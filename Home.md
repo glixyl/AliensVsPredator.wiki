@@ -1,4 +1,5 @@
-#AliensVsPredator Wikipedia
+![](http://aliensvspredator.org/image/aliensvspredator.png)
+#Wikipedia
 
 ##Introduction
 
