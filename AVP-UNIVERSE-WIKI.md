@@ -5,7 +5,7 @@ AliensVsPredator mod spans the entire AVP Universe including Earth, LV-223 (Vard
 Author:  
 Ri5ux  
 
-contributed to by:  
+Contributors:  
 Artwork: CyberCat5555  
 Code: Hsyyid, glixyl  
 Sound Enhancements: ender23  
