@@ -9,9 +9,14 @@ Artwork: CyberCat5555
 Code: Hsyyid, glixyl  
 Sound: ender23  
 
-##Ores
-
+##Blocks  
+###Ores
 Copper  
 Bauxite (Aluminum)  
 Silicon  
 Lithium  
+
+##Entities
+###Aliens (Xenomorphs)  
+Ovamorph  
+Hammerpede  
