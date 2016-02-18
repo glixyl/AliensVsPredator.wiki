@@ -14,6 +14,8 @@ This armor set allows the wearer to climb vertical surfaces, but only if they ha
 #Marine Armor  
 This armor set is a higher tier technology that requires the assembler to create the helmet, which is this sets true power as it allows you to scan the area for threats.  When worn as a set, the armor also imbues the wearer with resistance and strength.  
 
+![](https://glixyl.files.wordpress.com/2016/02/tact-helm.png)
+
 #Yautja Celtic Armor  
 This is the best armor set in the game, which gains the player jump boost and partial invisibility if the wrist bracer is equipped.  Fall damage is also negated.  You need to craft the Yautja set within the assembler, which requires Yautja artifacts- which drop 25% of the time you kill a Yautja (Predator).  Thermal and Electromagnetic vision may be toggled with the 'V' key by default.
 
