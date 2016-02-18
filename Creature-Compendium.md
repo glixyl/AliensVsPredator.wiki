@@ -1,16 +1,18 @@
 ##Aliens (Xenomorphs)  
 Ovamorph  
+Chestburster  
 Hammerpede  
 Facehugger  
 Protomorph  
 Trilobyte  
+Aqua Xenomorph  
 Drone  
 Warrior  
 Spitter  
 Crusher  
 Praetorian  
-...  
-   
+Queen  
+     
 ##Marine
 AR  
 Sniper  
