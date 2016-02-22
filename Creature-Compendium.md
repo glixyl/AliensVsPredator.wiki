@@ -3,7 +3,7 @@ Ovamorph
 Chestburster  
 Hammerpede  
 Facehugger  
-Protomorph  
+Protomorph (Deacon)  
 Trilobyte  
 Aqua Xenomorph  
 Drone  
