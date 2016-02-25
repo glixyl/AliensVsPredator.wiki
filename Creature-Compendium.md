@@ -19,7 +19,7 @@ Sniper
 Pulse Rifle  
 
 ##Predator
-Yautja  
+Yautja - Predators are hostile towards players unless they are submissive  
 Berserker (Mr. Black)  
 
 ##Engineer
