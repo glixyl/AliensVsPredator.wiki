@@ -1,5 +1,3 @@
-![](http://aliensvspredator.org/image/aliensvspredator.png)
-
 AliensVsPredator mod spans the entire AVP Universe including Earth, LV-223 (Varda), LV-426 (Acheron) and more yet to be announced worlds.  
 
 Author:  
